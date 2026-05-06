@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ChargePoint SL</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #f59e0b;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 15px;
+            text-decoration: none;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 70px 20px;
+            background: #fff4db;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        .hero button {
+            padding: 12px 25px;
+            background: #f59e0b;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .box {
+            border: 1px solid #ccc;
+            padding: 20px;
+            width: 220px;
+            background: white;
+            border-radius: 8px;
+        }
+
+        footer {
+            background: #f59e0b;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Responsive part */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .box {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>ChargePoint SL</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Problem</a>
+        <a href="#">Features</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Find Charging Points Near You</h1>
+    <p>Locate places to charge your phone during power outages.</p>
+    <button>Find Now</button>
+</div>
+
+<section>
+    <h2>The Problem</h2>
+    <p>Frequent power outages make it hard to keep devices charged.</p>
+</section>
+
+<section>
+    <h2>Features</h2>
+    <div class="features">
+        <div class="box">Nearby Charging Locations</div>
+        <div class="box">Availability Status</div>
+        <div class="box">Price Information</div>
+    </div>
+</section>
+
+<section>
+    <h2>How It Works</h2>
+    <p>1. Enter Location → 2. Find Stations → 3. Charge Device</p>
+</section>
+
+<footer>
+    <p>© Kadija Barrie, BBIB 1201, Semester 2, 2026</p>
+</footer>
+
+</body>
+</html>
